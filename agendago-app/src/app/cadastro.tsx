@@ -56,7 +56,7 @@ export default function Cadastro() {
 
       <Text style={s.label}>Telefone (opcional)</Text>
       <TextInput style={s.input} value={telefone} onChangeText={setTelefone}
-        placeholder="86999990000" keyboardType="phone-pad" />
+        placeholder="(**)*****-****" keyboardType="phone-pad" />
 
       <Text style={s.label}>Senha</Text>
       <TextInput style={s.input} value={senha} onChangeText={setSenha}
