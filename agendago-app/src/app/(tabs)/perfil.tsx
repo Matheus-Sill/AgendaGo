@@ -19,7 +19,7 @@ export default function Perfil() {
         <View style={s.centro}>
           <View style={s.avatar}><Text style={s.avatarTxt}>{iniciais(cliente.nome)}</Text></View>
           <Text style={s.nome}>{cliente.nome}</Text>
-          <Text style={s.info}>Gmail: {cliente.gmail}</Text>
+          <Text style={s.info}>Perfil: {cliente.gmail}</Text>
           <Text style={s.info}>Telefone: {cliente.telefone ?? 'não informado'}</Text>
           <TouchableOpacity style={s.sair} onPress={confirmarSaida}>
             <Text style={s.sairTxt}>Sair da conta</Text>
