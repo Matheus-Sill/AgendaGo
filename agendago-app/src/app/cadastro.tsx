@@ -47,11 +47,11 @@ export default function Cadastro() {
       keyboardShouldPersistTaps="handled"
     >
       <Text style={s.label}>Nome</Text>
-      <TextInput style={s.input} value={nome} onChangeText={setNome} placeholder="Seu nome completo" />
+      <TextInput style={s.input} value={nome} onChangeText={setNome} placeholder="Seu nome" />
 
       <Text style={s.label}>Gmail</Text>
       <TextInput style={s.input} value={gmail} onChangeText={setGmail}
-        placeholder="seunome@gmail.com" autoCapitalize="none" autoCorrect={false}
+        placeholder="Digite o seu e-mail" autoCapitalize="none" autoCorrect={false}
         keyboardType="email-address" />
 
       <Text style={s.label}>Telefone (opcional)</Text>
