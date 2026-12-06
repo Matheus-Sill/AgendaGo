@@ -44,7 +44,7 @@ export default function Login() {
 
           <Text style={s.label}>Gmail</Text>
           <TextInput style={s.input} value={gmail} onChangeText={setGmail}
-            placeholder="seunome@gmail.com" autoCapitalize="none" autoCorrect={false}
+            placeholder="Digite o seu e-mail" autoCapitalize="none" autoCorrect={false}
             keyboardType="email-address" />
 
           <Text style={s.label}>Senha</Text>
